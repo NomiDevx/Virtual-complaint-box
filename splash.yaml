@@ -1,0 +1,12 @@
+flutter_native_splash:
+  color: "#000000"  # Background color of the splash screen
+  image: assets/images/complain.png  # Path to the splash screen image
+  android:fullscreen: true  # Fullscreen mode for Android
+
+  android_12:
+    color: "#000000"  # Background color of the splash screen
+    image: assets/images/complain.png  # Path to the splash screen image
+    android:fullscreen: true  # Fullscreen mode for Android
+    # android:icon: "mipmap-xxxhdpi/ic_launcher.png"  # Path to the app icon  
+
+  web : false;
